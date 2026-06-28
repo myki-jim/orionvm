@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A9561A0E2FEFF70C007A69FD /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = A95619E12FEF5743007A69FD /* SwiftTerm */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A95619D22FEF5743007A69FD /* NextOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NextOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A9561A0E2FEFF70C007A69FD /* SwiftTerm in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = NextOS;
 			packageProductDependencies = (
+				A95619E12FEF5743007A69FD /* SwiftTerm */,
 			);
 			productName = NextOS;
 			productReference = A95619D22FEF5743007A69FD /* NextOS.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = A95619C92FEF5743007A69FD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A95619E02FEF5743007A69FD /* XCRemoteSwiftPackageReference "SwiftTerm" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A95619D32FEF5743007A69FD /* Products */;
 			projectDirPath = "";
@@ -251,9 +260,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NextOS/NextOS.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PKR3M2H395;
+				ENABLE_DEBUG_DYLIB = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -265,13 +276,51 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/libs-simulator",
+					"$(PROJECT_DIR)/libs-device",
+				);
 				MARKETING_VERSION = 1.0;
+				"OTHER_LDFLAGS[sdk=iphoneos*]" = (
+					"$(inherited)",
+					"-Wl,-force_load,$(PROJECT_DIR)/libs-device/libqemu-all.a",
+					"$(PROJECT_DIR)/libs-device/libgio-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libgobject-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libgmodule-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libglib-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libpcre2-8.a",
+					"$(PROJECT_DIR)/libs-device/libintl.a",
+					"$(PROJECT_DIR)/libs-device/libfdt.a",
+					"$(PROJECT_DIR)/libs-device/_libffi.a",
+					"$(PROJECT_DIR)/libs-device/_libucontext.a",
+					"-liconv",
+					"-lz",
+					"-lbz2",
+				);
+				"OTHER_LDFLAGS[sdk=iphonesimulator*]" = (
+					"$(inherited)",
+					"-Wl,-force_load,$(PROJECT_DIR)/libs-simulator/libqemu-all.a",
+					"$(PROJECT_DIR)/libs-simulator/libgio-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libgobject-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libgmodule-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libglib-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libpcre2-8.a",
+					"$(PROJECT_DIR)/libs-simulator/libintl.a",
+					"$(PROJECT_DIR)/libs-simulator/libfdt.a",
+					"$(PROJECT_DIR)/libs-simulator/_libucontext.a",
+					"-lffi",
+					"-liconv",
+					"-lz",
+					"-lbz2",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.jimmyki.NextOS;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "NextOS/NextOS-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -283,9 +332,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NextOS/NextOS.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = PKR3M2H395;
+				ENABLE_DEBUG_DYLIB = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -297,13 +348,51 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/libs-simulator",
+					"$(PROJECT_DIR)/libs-device",
+				);
 				MARKETING_VERSION = 1.0;
+				"OTHER_LDFLAGS[sdk=iphoneos*]" = (
+					"$(inherited)",
+					"-Wl,-force_load,$(PROJECT_DIR)/libs-device/libqemu-all.a",
+					"$(PROJECT_DIR)/libs-device/libgio-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libgobject-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libgmodule-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libglib-2.0.a",
+					"$(PROJECT_DIR)/libs-device/libpcre2-8.a",
+					"$(PROJECT_DIR)/libs-device/libintl.a",
+					"$(PROJECT_DIR)/libs-device/libfdt.a",
+					"$(PROJECT_DIR)/libs-device/_libffi.a",
+					"$(PROJECT_DIR)/libs-device/_libucontext.a",
+					"-liconv",
+					"-lz",
+					"-lbz2",
+				);
+				"OTHER_LDFLAGS[sdk=iphonesimulator*]" = (
+					"$(inherited)",
+					"-Wl,-force_load,$(PROJECT_DIR)/libs-simulator/libqemu-all.a",
+					"$(PROJECT_DIR)/libs-simulator/libgio-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libgobject-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libgmodule-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libglib-2.0.a",
+					"$(PROJECT_DIR)/libs-simulator/libpcre2-8.a",
+					"$(PROJECT_DIR)/libs-simulator/libintl.a",
+					"$(PROJECT_DIR)/libs-simulator/libfdt.a",
+					"$(PROJECT_DIR)/libs-simulator/_libucontext.a",
+					"-lffi",
+					"-liconv",
+					"-lz",
+					"-lbz2",
+				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.jimmyki.NextOS;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "NextOS/NextOS-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -332,6 +421,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A95619E02FEF5743007A69FD /* XCRemoteSwiftPackageReference "SwiftTerm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/migueldeicaza/SwiftTerm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A95619E12FEF5743007A69FD /* SwiftTerm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A95619E02FEF5743007A69FD /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = SwiftTerm;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A95619CA2FEF5743007A69FD /* Project object */;
 }

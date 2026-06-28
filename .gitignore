@@ -1,0 +1,37 @@
+# Xcode
+*.xcuserdata
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+
+# Build
+build/
+*.o
+*.d
+*.dSYM
+*.bak
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods
+Pods/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Screenshots / temp
+screenshot_*.png
+null.*

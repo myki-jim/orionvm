@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "updateURL": "https://raw.githubusercontent.com/myki-jim/orionvm/main/images.json",
+  "images": [
+    {
+      "id": "alpine-3.21",
+      "name": "Alpine Linux 3.21",
+      "os": "Alpine",
+      "version": "3.21.0",
+      "arch": "aarch64",
+      "url": "https://dl-cdn.alpinelinux.org/alpine/v3.21/releases/aarch64/alpine-virt-3.21.0-aarch64.iso",
+      "sizeBytes": 55000000,
+      "type": "iso",
+      "description": "轻量级安全 Linux 发行版，仅 55MB，适合资源受限环境"
+    },
+    {
+      "id": "ubuntu-24.04-server",
+      "name": "Ubuntu Server 24.04",
+      "os": "Ubuntu",
+      "version": "24.04 LTS",
+      "arch": "aarch64",
+      "url": "https://cdimage.ubuntu.com/releases/24.04/release/ubuntu-24.04-live-server-arm64.iso",
+      "sizeBytes": 2600000000,
+      "type": "iso",
+      "description": "Ubuntu Server LTS，长期支持版本，生态最丰富的 Linux 发行版"
+    },
+    {
+      "id": "debian-12",
+      "name": "Debian 12",
+      "os": "Debian",
+      "version": "12",
+      "arch": "aarch64",
+      "url": "https://cdimage.debian.org/debian-cd/current/arm64/iso-cd/debian-12.0.0-arm64-netinst.iso",
+      "sizeBytes": 650000000,
+      "type": "iso",
+      "description": "Debian 稳定版，以通用性和稳定性著称"
+    }
+  ]
+}
